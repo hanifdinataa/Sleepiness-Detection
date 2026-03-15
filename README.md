@@ -123,9 +123,4 @@ Menjalankan unit test untuk fungsi metrik:
 python -m unittest discover -s tests
 ```
 
-## Ide Pengembangan Lanjut
 
-- Tambahkan deteksi pose kepala
-- Tambahkan notifikasi Telegram/desktop
-- Simpan snapshot saat alarm aktif
-- Integrasi dashboard Streamlit atau Flask
